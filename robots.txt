@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://glora-digital.vercel.app/sitemap.xml
