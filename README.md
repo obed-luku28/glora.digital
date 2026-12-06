@@ -44,3 +44,4 @@ Glora conçoit des sites vitrines, boutiques e-commerce, applications web et pla
 - **WhatsApp :** [+243 964 385 955](https://wa.me/243964385955?text=Bonjour%20Glora%2C%20je%20souhaite%20un%20site%20web.)
 - **Instagram :** [@glora_digital](https://www.instagram.com/glora_digital/)
 - **Localisation :** Kinshasa, République Démocratique du Congo (RDC)
+
